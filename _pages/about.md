@@ -21,17 +21,17 @@ Here's my [**CV**](/files/resume.pdf).
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉 [WAVE-0](/release/wave0/) has been accepted to ICLR 2027!
 - *2026.10*: &nbsp;🎉 We released [WAVE-0](/release/wave0/), bringing lightweight future prediction to pretrained VLA policies!
 - *2026.06*: &nbsp;🎉 [CTRL-S](https://github.com/hmwang2002/CTRL-S) is accepted by ECCV 2026!
 - *2026.03*: &nbsp;🎉 We released [CTRL-S](https://github.com/hmwang2002/CTRL-S), welcome to have a try!
 - *2026.01*: &nbsp;🎉 [InternSVG](https://hmwang2002.github.io/release/internsvg/) and [InternSpatial](https://arxiv.org/abs/2506.18385) are accepted by ICLR 2026!
 - *2025.10*: &nbsp;🎉 We released [InternSVG](https://hmwang2002.github.io/release/internsvg/), welcome to have a try!
 - *2025.09*: &nbsp;🎉 [VecFormer](https://hmwang2002.github.io/release/vecformer/) and [ArchCAD-400K](https://arxiv.org/abs/2503.22346) are accepted by NeurIPS 2025!
-- *2025.08*: &nbsp;🎉 Our team released [InternVL 3.5](https://github.com/OpenGVLab/InternVL), welcome to have a try!
 
 # 📝 Selected Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='/release/wave0/assets/method.webp' alt="WAVE-0 two-stage training architecture" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='/release/wave0/assets/method.webp' alt="WAVE-0 two-stage training architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction](https://arxiv.org/abs/2610.18568)
